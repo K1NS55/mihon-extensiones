@@ -120,8 +120,8 @@ def manhwaweb(p):
     p.passed.append(f"{len(links)} versiones de capítulos publicados")
     link = next(link for link in links if link)
     chapter_slug = link.replace(details["_id"], details["real_id"]).rstrip("/").split("/")[-1]
-    pages = p.get(api + "/chapters/see/" + urllib.parse.quote(chapter_slug, safe=""), "páginas del capítulo")["chapter"]["img"]
-    p.pages(pages)
+    pages = p.get(api + "/chapters/see_new/" + urllib.parse.quote(chapter_slug, safe=""), "páginas del capítulo")["img"]
+    p.pages([image for image in pages if image.startswith("http")])
 
 
 def main():
