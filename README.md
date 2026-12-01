@@ -32,7 +32,7 @@ Después de añadir el repositorio, instala las fuentes desde la lista de extens
 Las instalaciones requieren la autorización habitual de Android y, cuando Mihon lo solicite,
 confirmar la confianza en la extensión.
 
-Huella SHA-256 del certificado de publicación:
+Huella SHA-256 del catálogo general:
 
 ```text
 a1cfdced847c7c2ed8699186337b5d36ad9afd4036e57ca72f385066f7332fde
@@ -42,6 +42,21 @@ Los paquetes usan el prefijo `eu.kanade.tachiyomi.extension.k1ns55` para no reem
 los APK firmados por Keiyoushi. Los identificadores de fuente se conservan; si ya instalaste
 la misma fuente desde otro repositorio, evita mantener ambas extensiones activas.
 La lectura sin conexión utiliza las descargas nativas de Mihon.
+
+### ManhwaWeb 1.6.15
+
+Agrega también este catálogo en Mihon para instalar la versión corregida de ManhwaWeb:
+
+```text
+https://raw.githubusercontent.com/K1NS55/mihon-extensiones/manhwaweb-descarga/index.json
+```
+
+Elige **ManhwaWeb 1.6.15** del catálogo **ManhwaWeb de K1NS55**. Si tienes instalada la
+1.6.14, desinstala solo esa extensión antes de instalar la 1.6.15. Android requiere
+reinstalar ManhwaWeb porque esta versión usa una firma nueva. El identificador de
+fuente y los enlaces de capítulos se conservan para que Mihon reconozca el progreso.
+Si ya instalaste manualmente la 1.6.15 de este repositorio, agrega el catálogo y
+actualiza la lista de extensiones para que Mihon reconozca la instalación.
 
 ## Estado de verificación
 
