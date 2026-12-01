@@ -1,0 +1,35 @@
+{
+  "name": "ManhwaWeb de K1NS55",
+  "badgeLabel": "K1NS55",
+  "signingKey": "5cbaaa497ec268cd71276d439585c0da90aac34d6e1d60c1f0a163cb82ce901b",
+  "contact": {
+    "website": "https://github.com/K1NS55/mihon-extensiones",
+    "discord": null
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "ManhwaWeb",
+        "packageName": "eu.kanade.tachiyomi.extension.k1ns55.es.manhwaweb",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/K1NS55/mihon-extensiones/a0568162baa3fe9506e8dd9795a2959ca84daec1/ManhwaWeb-1.6.15.apk",
+          "iconUrl": "https://raw.githubusercontent.com/K1NS55/mihon-extensiones/repo/icon/eu.kanade.tachiyomi.extension.k1ns55.es.manhwaweb.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106015,
+        "versionName": "1.6.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5943212552955476721",
+            "name": "ManhwaWeb",
+            "language": "es",
+            "homeUrl": "https://manhwaweb.com",
+            "mirrorUrls": []
+          }
+        ]
+      }
+    ]
+  },
+  "extensionListUrl": null
+}
